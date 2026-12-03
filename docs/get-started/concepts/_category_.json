@@ -1,0 +1,10 @@
+{
+  "label": "Core concepts",
+  "position": 4,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "title": "Core concepts",
+    "description": "The ideas behind N-Ops: how a request flows, and the building blocks every module shares."
+  }
+}

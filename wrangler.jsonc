@@ -7,7 +7,10 @@
     "name": "n-ops-docs",
 	"compatibility_date": "2025-06-08",
 	"assets": {
-		"directory": "./build"
+		"directory": "./build",
+		// matches trailingSlash: false in docusaurus.config.ts
+		"html_handling": "drop-trailing-slash",
+		"not_found_handling": "404-page"
 	},
 	"observability": {
 		"enabled": true
