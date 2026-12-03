@@ -63,6 +63,9 @@ const config: Config = {
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
+    // shortcut: SWC's native addon can't load on Cloudflare's build machines (ERR_SWC_NATIVE_CACHE),
+    // so use the slower default tools. Try removing this when SWC or the build image fixes it.
+    faster: false,
   },
 
   url: 'https://docs.nops.app',
