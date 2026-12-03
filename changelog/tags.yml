@@ -1,0 +1,8 @@
+docs:
+  label: Docs
+  permalink: /docs
+  description: Changes to the N-Ops documentation
+release:
+  label: Release
+  permalink: /release
+  description: N-Ops releases
