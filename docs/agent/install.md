@@ -1,41 +1,32 @@
 ---
-title: Install the agent
-sidebar_label: Install
+title: Run the agent
+sidebar_label: Run
 sidebar_position: 2
-description: Add a server in the web app, copy its join ID and install the agent.
+description: Run the agent and orchestrator from source for development.
 ---
 
-# Install the agent
+# Run the agent
 
-:::note Work in progress
-The install command is a placeholder until the agent's first release. Copy the real command from the web app when you add a server.
+:::note No installer yet
+There are no packages or releases, and servers can't be added from the web app yet.
 :::
 
-## 1. Add the server in the web app
+You need Go.
 
-Add a server and copy its **join ID**. The join ID ties this machine to your organization.
-
-## 2. Install on the server
-
-Run the install command shown in the web app on the server, as a user that can install system services.
-
-```bash title="On the server (placeholder)"
-# Copy the real command from the web app. It includes your join ID.
-nops-agent join --id YOUR_JOIN_ID
+```bash
+git clone https://github.com/Neko-Nik-Org/N-Ops-Agent.git
+cd N-Ops-Agent
+go run ./cmd/orchestrator        # listens on port 50051
 ```
 
-{/* TODO: replace with the real install command, package names and supported distributions. */}
+In a second terminal on the same machine:
 
-## 3. Check it in the web app
+```bash
+NOPS_SERVER_ID=web-01 go run ./cmd/agent
+```
 
-Within a few moments the server shows as online, with its OS, kernel, architecture and metrics.
+The orchestrator logs `server online`, then a heartbeat every 5 seconds.
 
-## 4. Tag it
-
-Add tags so the right [access policies](/guides/servers-and-access#access-policies) and people apply.
-
-## Requirements
-
-- Linux.
-- Outbound access from the server to your control plane.
-- Docker or Podman, only if you want to manage containers on this server.
+:::warning Development only
+The orchestrator listens on every network interface and accepts any client. Block port `50051` from other machines.
+:::

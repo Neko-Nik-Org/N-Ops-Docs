@@ -7,6 +7,10 @@ description: The five steps every request in N-Ops goes through, from the browse
 
 # How a request flows
 
+:::note The design
+This is how N-Ops is designed to work. Server queues, approvals and the audit log are not working yet. See [Project status](/get-started/status).
+:::
+
 Every action in N-Ops takes the same five steps, whether it is restarting a container, running a script on fifty servers or revealing a password. Once you know them, most of N-Ops makes sense: who may do what, why some things wait, and where to look afterwards.
 
 ```mermaid

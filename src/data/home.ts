@@ -97,7 +97,7 @@ export const SECTIONS: SectionCard[] = [
   {
     id: 'api',
     title: 'API',
-    description: 'Read-only API keys, scoped to the secrets an app needs. Pull config into CI and services.',
+    description: 'Reference for the N-Ops Main API: sign-in, users, roles, tags and the vault.',
     to: '/api',
     icon: 'braces',
   },

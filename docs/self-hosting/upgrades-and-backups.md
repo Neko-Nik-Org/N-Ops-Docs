@@ -15,17 +15,24 @@ A full backup has two parts:
 
 Keep at least one copy off the machine, and test a restore now and then. A backup you have never restored is a guess.
 
+## Passwords from older builds
+
+Passwords are now stored as Argon2 hashes. Accounts created by an older build can't sign in until the password is reset with **Forgot password** or by an admin. Phones linked before the change must be linked again.
+
 ## Upgrade
 
-1. Read the [release notes](https://github.com/Neko-Nik-Org/N-Ops-Main-API/releases) for the version you are moving to.
+There are no tagged releases or automatic database migrations yet.
+
+1. Check what changed in the repositories, including `docs/Schema/PGSQL.sql`.
 2. Take a backup.
-3. Pull the new images and restart.
+3. Apply any schema changes to the database by hand.
+4. Pull the new images and recreate the containers.
 
 ```bash
-docker compose pull
-docker compose up -d
-```
+docker pull neko7nik/n-ops-main-api:latest
+docker rm -f n-ops-main-api    # then run it again, as in the Docker guide
 
-Agents reconnect by themselves once the control plane is back. Jobs for servers wait in their queues during the restart.
+cd N-Ops-Admin-UI && docker compose pull && docker compose up -d
+```
 
 {/* TODO: document agent version compatibility once versioning is set. */}

@@ -8,6 +8,10 @@ description: The words you will see across N-Ops, explained once.
 
 The words you will see across N-Ops, explained once.
 
+:::note
+Some of these aren't working yet, including servers, policies, workflows, approvals, API keys and the audit log. See [Project status](/get-started/status).
+:::
+
 ## Organization
 
 Everything in N-Ops belongs to one organization: people, servers, tags, secrets and the audit log.

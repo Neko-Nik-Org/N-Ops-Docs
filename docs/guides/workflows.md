@@ -7,6 +7,10 @@ description: Build workflows on a visual canvas with schedules, triggers, comman
 
 # Automation workflows
 
+:::info Preview
+Workflows are a preview. The screens in the web app run on **sample data** because the Main API has no endpoints for this yet, so nothing is saved or enforced. This page describes the intended behaviour. See [Project status](/get-started/status).
+:::
+
 Automation you can see.
 
 ## What a workflow is

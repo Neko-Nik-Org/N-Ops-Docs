@@ -1,57 +1,49 @@
 ---
 title: Quickstart
 sidebar_position: 3
-description: Start the control plane, sign in, connect your first server and invite your team.
+description: Start the control plane, create your organization, invite your team and store your first secret.
 ---
 
 # Quickstart
 
-This page takes you from nothing to a running control plane with one server connected and your team invited.
+This page takes you from nothing to a running control plane with your team invited and a first secret stored.
 
 :::note Work in progress
-N-Ops is in active development. Commands and screen names on this page may change before 1.0.
+N-Ops is in early development. Connecting servers isn't possible yet. See [Project status](./status.md).
 :::
-
-## Before you start
-
-- A Linux machine for the control plane, with Docker or Podman installed (skip this if you use Managed Cloud).
-- At least one Linux server you want to manage.
-- A domain name and TLS certificate if the web app will be reachable from outside your network.
 
 ## 1. Start the control plane
 
-Follow [Self-hosting with Docker](/self-hosting/docker) or [Self-hosting with Podman](/self-hosting/podman). When it is running, open the web app in your browser.
+Follow [Self-hosting with Docker](/self-hosting/docker) or [Self-hosting with Podman](/self-hosting/podman).
 
-On Managed Cloud, open the address you were given when your account was created.
+On Managed Cloud, open the address you were given and skip to step 3.
 
-## 2. Create the first admin
+## 2. Create your organization
 
-Create the admin account for your organization, then turn on multi-factor sign-in straight away: an authenticator app, a security key or an email code. See [Sign-in and MFA](/security/sign-in).
+1. Open `/super-admin` on your web app's address and unlock it with your `SUPER_ADMIN_KEY`. This page isn't linked from the menu.
+2. Create an organization and set its limits.
+3. Invite the organization's first admin by email.
+4. Open the link in the email, choose a name, username and password, then sign in.
 
-{/* TODO: describe the exact first-run screen once it is final. */}
+## 3. Secure your account
 
-## 3. Create a few tags
+Verify your email under **Account → Profile**. You need a verified email to reset a forgotten password.
 
-Tags group servers, secrets and people. Most rules in N-Ops point at tags rather than single servers, so a handful of tags such as `production`, `staging` and `web` will save time later. See [Building blocks](./concepts/building-blocks.md#tags).
+Two-factor sign-in isn't available yet. To limit who can sign in, add a [sign-in policy](/security/sign-in) with IP ranges.
 
-## 4. Connect your first server
+## 4. Create tags
 
-1. In the web app, add a server and copy its **join ID**.
-2. On the server, install the agent with that join ID. See [Install the agent](/agent/install).
-3. Back in the web app, the server appears with its OS, kernel, architecture and live metrics.
+Tags group secrets by environment, such as `production` and `staging`. Roles are limited by tag, so create these first. See [Building blocks](./concepts/building-blocks.md#tags).
 
 ## 5. Invite your team
 
-Invite people from the web app and give each one a role. Roles decide what a person can do; tags decide where. See [People, roles & audit](/guides/people-roles-and-audit).
+Create roles, then invite people by email and give each one a role. See [People, roles & audit](/guides/people-roles-and-audit).
 
-## 6. Try it out
+## 6. Store a secret
 
-- Open a [browser terminal](/guides/terminal-containers-and-files) on the new server.
-- Store a secret in the [vault](/guides/vault) and reveal it.
-- Open the [audit log](/security/audit-log) and find both actions.
+Create a project in the [vault](/guides/vault), pick an environment, then add a variable or import a `.env` file.
 
 ## Next
 
-- [How a request flows](./concepts/architecture.md)
-- [Servers & access policies](/guides/servers-and-access)
 - [Link the mobile app](/mobile/link-your-phone)
+- [How a request flows](./concepts/architecture.md)

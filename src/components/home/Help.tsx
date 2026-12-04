@@ -59,7 +59,7 @@ export function Closing(): ReactNode {
             <Link className={clsx(styles.btn, styles.btnPrimary)} to="/get-started/quickstart">
               Start the quickstart <ArrowRight size={18} />
             </Link>
-            <Link className={clsx(styles.btn, styles.btnOnDark)} href={LINKS.github}>
+            <Link className={clsx(styles.btn, styles.btnOnDark)} href="https://github.com/Neko-Nik-Org">
               <Icon name="github" size={18} /> Star on GitHub
             </Link>
           </div>

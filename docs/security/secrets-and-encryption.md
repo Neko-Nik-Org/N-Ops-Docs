@@ -6,6 +6,10 @@ description: How stored secrets are encrypted, revealed by tag, versioned and re
 
 # Secrets & encryption
 
+:::note
+Encryption, tag access and version history work for environment variables in the [vault](/guides/vault). Audit records, command output redaction and the private vault are not working yet.
+:::
+
 ## Encrypted at rest
 
 Stored secrets are encrypted with **AES-256-GCM**. On a self-hosted control plane, keep the encryption key backed up away from the machine. See [Configuration](/self-hosting/configuration).

@@ -6,9 +6,13 @@ description: Connect PostgreSQL and run queries from the browser. Redis and Rabb
 
 # Databases & services
 
+:::info Planned
+Database and service management is not working yet. This page describes what it is meant to do. See [Project status](/get-started/status).
+:::
+
 PostgreSQL first, more to come.
 
-## What you can do today
+## What it will do
 
 - Connect PostgreSQL databases running on your servers.
 - Run queries from the browser.
@@ -18,7 +22,7 @@ PostgreSQL first, more to come.
 
 | Service | Status |
 | --- | --- |
-| PostgreSQL | Available |
+| PostgreSQL | Planned, first |
 | Redis | Planned |
 | RabbitMQ | Planned |
 
