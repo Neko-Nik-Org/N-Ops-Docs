@@ -6,6 +6,10 @@ description: Invite people, give them roles, manage API keys and tags, and read 
 
 # People, roles & audit
 
+:::note
+Users, roles, tags and invitations work today. API keys, multi-factor sign-in and the audit log are not working yet. See [Project status](/get-started/status).
+:::
+
 Who is in, what they can do, and what they did.
 
 ## What you can do
@@ -15,6 +19,10 @@ Who is in, what they can do, and what they did.
 - Require **multi-factor sign-in** for everyone.
 - Create **read-only API keys** scoped to specific secrets.
 - Search the **audit log** for any sign-in, reveal, command or change.
+
+## Invitations
+
+Invite someone by email with a role, an optional sign-in policy, an expiry from 1 hour to 21 days and a note. Pending invitations can be revoked.
 
 ## Roles
 

@@ -6,6 +6,10 @@ description: Make sensitive actions wait for a second person, discuss them in a 
 
 # Approvals & sign-off
 
+:::info Preview
+Approvals are a preview. The screens in the web app run on **sample data** because the Main API has no endpoints for this yet, so nothing is saved or enforced. This page describes the intended behaviour. See [Project status](/get-started/status).
+:::
+
 Ask first, decide together.
 
 ## How an approval works
@@ -18,6 +22,13 @@ Ask first, decide together.
 
 Requests that nobody decides in time **expire**.
 
+## In the preview
+
+- A request is a command, a module action or an SSH session, with the server, the Linux user and a reason.
+- You can't approve your own request.
+- A request nobody decides on expires after **30 minutes**.
+- An approver can leave a short note when denying.
+
 ## What needs approval
 
 You choose. Approval can be required by:
@@ -27,7 +38,7 @@ You choose. Approval can be required by:
 
 ## On your phone
 
-The [mobile app](/mobile) has a screen for reviewing and deciding requests. It stays empty until the API supports approvals.
+The [mobile app](/mobile) has a screen for requests. It stays empty until the API supports approvals.
 
 ## In the audit log
 

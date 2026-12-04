@@ -15,12 +15,12 @@ N-Ops is licensed under the [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.
 | Part | Built with | Where |
 | --- | --- | --- |
 | Core API (control plane) | Rust | [Neko-Nik-Org/N-Ops-Main-API](https://github.com/Neko-Nik-Org/N-Ops-Main-API) |
-| Agent | Go | [Neko-Nik-Org on GitHub](https://github.com/Neko-Nik-Org) |
-| Web app | React + TypeScript | [Neko-Nik-Org on GitHub](https://github.com/Neko-Nik-Org) |
-| Mobile apps | React Native | [Neko-Nik-Org on GitHub](https://github.com/Neko-Nik-Org) |
+| Agent | Go | [Neko-Nik-Org/N-Ops-Agent](https://github.com/Neko-Nik-Org/N-Ops-Agent) |
+| Web app | React + TypeScript | [Neko-Nik-Org/N-Ops-Admin-UI](https://github.com/Neko-Nik-Org/N-Ops-Admin-UI) |
+| Mobile apps | React Native | [Neko-Nik-Org/N-Ops-Mobile-App](https://github.com/Neko-Nik-Org/N-Ops-Mobile-App) |
+| Breached password dataset | Go | [Neko-Nik-Org/N-Ops-PLD-Cron](https://github.com/Neko-Nik-Org/N-Ops-PLD-Cron) |
+| Website | Astro | [Neko-Nik-Org/N-Ops-WebSite](https://github.com/Neko-Nik-Org/N-Ops-WebSite) |
 | These docs | Docusaurus | [Improve the docs](./docs.md) |
-
-{/* TODO: link each repository directly once they are public. */}
 
 ## Ways to help
 

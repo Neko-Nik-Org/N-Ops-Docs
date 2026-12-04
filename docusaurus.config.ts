@@ -10,8 +10,7 @@ import type {Options as DocsOptions} from '@docusaurus/plugin-content-docs';
 /* -------------------------------------------------------------------------- */
 const SITE = 'https://nops.app';
 const GITHUB = 'https://github.com/Neko-Nik-Org/N-Ops-Main-API';
-// TODO: confirm the docs repo name. Used for "Edit this page" links.
-const DOCS_REPO = 'https://github.com/Neko-Nik-Org/docs.nops.app';
+const DOCS_REPO = 'https://github.com/Neko-Nik-Org/N-Ops-Docs';
 const YOUTUBE_DEMO = 'https://www.youtube.com/watch?v=ljCA4-unSYY';
 
 /* -------------------------------------------------------------------------- */
@@ -40,6 +39,8 @@ const docsOptions = (id: string): DocsOptions => ({
   sidebarPath: './sidebars.ts',
   editUrl: `${DOCS_REPO}/edit/main/`,
   breadcrumbs: true,
+  showLastUpdateTime: true,
+  showLastUpdateAuthor: true,
 });
 
 const [defaultSection, ...otherSections] = SECTIONS;
@@ -261,7 +262,7 @@ const config: Config = {
         {
           title: 'Community',
           items: [
-            {label: 'GitHub', href: GITHUB},
+            {label: 'GitHub', href: 'https://github.com/Neko-Nik-Org'},
             {label: 'Releases', href: `${GITHUB}/releases`},
             {label: 'YouTube', href: YOUTUBE_DEMO},
             {label: 'Report a vulnerability', href: `${SITE}/security`},
@@ -270,7 +271,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© 2024–${new Date().getFullYear()} Neko Nik · Powered by YSPL · Licensed under <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GNU GPL v3.0</a>`,
+      copyright: `© 2024–${new Date().getFullYear()} Neko Nik · Powered by YSPL · Licensed under <a href="/gpl" rel="license">GNU GPL v3.0</a>`,
     },
     prism: {
       theme: {

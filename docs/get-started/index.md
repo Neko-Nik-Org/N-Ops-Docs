@@ -26,6 +26,10 @@ There is also an [N-Ops app for iOS and Android](/mobile) with a smaller set of 
 Everything happens in the web app. There is no command-line tool to install on your laptop.
 :::
 
+## What works today
+
+N-Ops is still being built. Sign-in, users and roles, tags, invitations, the secrets vault and phone linking work now. Servers, approvals, workflows and monitoring are not working yet. See [Project status](./status.md).
+
 ## What it covers
 
 N-Ops is split into nine modules that share the same people, roles, tags and audit log:

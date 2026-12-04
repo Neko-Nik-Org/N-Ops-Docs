@@ -30,7 +30,7 @@ Messages without a code repeat the message in `code`. Some responses are plain t
 | `409` | Already taken or already done |
 | `410` | Code expired, or the mail server failed |
 | `412` | Health check failed, or the role still has users |
-| `417` | Database rejected the request, including duplicates and quota limits |
+| `417` | Database rejected the request (including duplicates and quota limits), or a stored password predates Argon2 and must be reset |
 | `422` | Invalid secret, or the change affected nothing |
 | `502` | Redis or an external service failed |
 

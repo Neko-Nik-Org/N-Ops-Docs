@@ -6,6 +6,10 @@ description: Use the browser terminal, run commands on many servers at once, and
 
 # Terminal, containers & files
 
+:::info Planned
+The terminal, containers and file manager module is not working yet. This page describes what it is meant to do. See [Project status](/get-started/status).
+:::
+
 Pick servers, then act on them. These are the **tools** you run by hand; to chain steps together, use [workflows](./workflows.md).
 
 ## Browser terminal

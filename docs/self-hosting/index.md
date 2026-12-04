@@ -16,8 +16,15 @@ N-Ops is in active development. Requirements and settings on these pages may cha
 
 ## What you run
 
-- **The control plane**, as containers on one Linux machine. It serves the web app and the API, and holds your inventory, rules, secrets, queues and audit log.
-- **The agent** on every server you manage. See the [Agent](/agent) section.
+| Part | Image or source |
+| --- | --- |
+| Main API, port `8686` | `neko7nik/n-ops-main-api` |
+| Web app, port `8080` | `neko7nik/n-ops-admin-ui` |
+| PostgreSQL and Redis | Compose file in the Main API repository |
+| RabbitMQ and an SMTP server | Your own, for email |
+| [Breached password dataset](./pwned-passwords.md), optional | `neko7nik/n-ops-pld-cron` |
+
+The [agent](/agent) for your servers is still in early development.
 
 ## Pick a runtime
 
@@ -29,8 +36,8 @@ N-Ops is in active development. Requirements and settings on these pages may cha
 ## Before you go live
 
 - [ ] Put the web app behind HTTPS on your own domain.
-- [ ] Set up email, so offline-server alerts and scheduled logs reach you.
-- [ ] Turn on MFA for every admin. See [Sign-in and MFA](/security/sign-in).
+- [ ] Set up email, so invitations, verification codes and password resets reach people.
+- [ ] Limit admin sign-ins by IP range. See [Sign-in and MFA](/security/sign-in).
 - [ ] Schedule backups and test a restore. See [Upgrades & backups](./upgrades-and-backups.md).
 
 {/* TODO: add minimum CPU, RAM and disk once measured. */}

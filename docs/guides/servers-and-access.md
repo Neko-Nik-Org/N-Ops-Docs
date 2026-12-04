@@ -6,6 +6,10 @@ description: Add servers with a join ID, group them by tag, and control what can
 
 # Server inventory & access
 
+:::info Preview
+Adding servers isn't possible yet. **Server policies** and the **command library** can be tried in the web app, but they run on sample data and enforce nothing. See [Project status](/get-started/status).
+:::
+
 One view of every machine, and the rules for each one.
 
 ## What you can do

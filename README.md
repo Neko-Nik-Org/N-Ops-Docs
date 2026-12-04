@@ -80,7 +80,6 @@ npm run deploy       # build and publish
 
 ## Before going live
 
-- Confirm `DOCS_REPO` at the top of `docusaurus.config.ts` (used for "Edit this page" links).
 - Replace the placeholders marked `TODO` in the docs (search the repo for `TODO`).
 - Point `docs.nops.app` at the Cloudflare Worker (see Deploy).
 

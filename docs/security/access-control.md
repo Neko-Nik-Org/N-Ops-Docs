@@ -6,6 +6,10 @@ description: Roles, server access policies, approvals and read-only API keys.
 
 # Access control
 
+:::note
+**Roles** and tags work today. Server access policies, approvals and API keys are not working yet. See [Project status](/get-started/status).
+:::
+
 ## Two checks, both must pass
 
 An action on a server goes ahead only if:

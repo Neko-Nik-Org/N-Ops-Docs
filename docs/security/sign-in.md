@@ -1,32 +1,34 @@
 ---
 title: Sign-in and MFA
 sidebar_position: 2
-description: Multi-factor sign-in, IP allowlists and geo-restrictions.
+description: Passwords, sign-in policies with IP and country limits, password reset and the mobile app.
 ---
 
 # Sign-in and MFA
 
-## Multi-factor sign-in
+## Password sign-in
 
-Every sign-in needs the password plus a second factor:
+People sign in with a username, password and a CAPTCHA check. A session lasts 3 hours and can be renewed with "keep me signed in". Passwords are stored as Argon2 hashes.
 
-| Factor | Notes |
-| --- | --- |
-| Authenticator app (TOTP) | Any standard authenticator app |
-| Security key (WebAuthn / FIDO2) | Hardware keys and platform passkeys |
-| Email code | A one-time code sent to the person's email |
+## Two-factor sign-in
 
-:::tip
-Security keys resist phishing best. Ask admins to use one.
+:::warning Not available yet
+Authenticator app and email codes are planned, along with security keys. The screens and policy switches exist, but the API can't verify a second factor. **Don't turn on 2FA enforcement yet.**
 :::
 
-## IP allowlists
+## Sign-in policies
 
-Limit sign-ins to trusted address ranges, such as your office or VPN.
+A policy is assigned to a user and can:
 
-## Geo-restrictions
+- limit sign-in to IP addresses or CIDR ranges, such as your office or VPN,
+- limit sign-in to chosen countries (needs location data in the database),
+- allow or refuse the mobile app.
 
-Block sign-ins from countries where your team doesn't work.
+See the [API reference](/api/access#access-restriction-policies).
+
+## Forgotten password
+
+**Forgot password** emails a code that lasts 5 minutes. The account's email must be verified. A verified address also gets a notice when the password changes.
 
 ## The mobile app
 

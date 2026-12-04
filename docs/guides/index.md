@@ -8,7 +8,7 @@ description: How to use each of the nine N-Ops modules day to day.
 
 # Guides
 
-How to use each N-Ops module day to day. Every module shares the same people, roles, tags and audit log, so what you set up in one carries over to the rest.
+How each N-Ops module works. Several are still being built; check [Project status](/get-started/status). Every module shares the same people, roles, tags and audit log, so what you set up in one carries over to the rest.
 
 | Module | In one line |
 | --- | --- |
