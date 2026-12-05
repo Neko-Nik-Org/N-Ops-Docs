@@ -9,7 +9,7 @@ description: Run the N-Ops Main API and web app with Podman.
 
 Follow the [Docker guide](./docker.md) with `podman` in place of `docker`. Use full image names, such as `docker.io/neko7nik/n-ops-main-api:latest`.
 
-:::note Work in progress
+:::note[Work in progress]
 The Podman steps haven't been verified against a release.
 :::
 

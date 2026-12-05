@@ -8,7 +8,7 @@ description: Keep a local, scheduled copy of the Have I Been Pwned password hash
 
 [N-Ops-PLD-Cron](https://github.com/Neko-Nik-Org/N-Ops-PLD-Cron) downloads the [Have I Been Pwned](https://haveibeenpwned.com/Passwords) Pwned Passwords hashes and keeps them up to date, so an API can check passwords by reading local files.
 
-:::note Not used by N-Ops yet
+:::note[Not used by N-Ops yet]
 The Main API doesn't check passwords against this dataset yet. You don't need it to run N-Ops.
 :::
 

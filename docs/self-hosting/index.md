@@ -10,7 +10,7 @@ description: Run the N-Ops control plane on your own servers with Docker or Podm
 
 Run the N-Ops control plane on your own servers, next to your own data. The software is the same as the managed service, under the [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html), with no feature walls.
 
-:::note Work in progress
+:::note[Work in progress]
 N-Ops is in active development. Requirements and settings on these pages may change before 1.0.
 :::
 

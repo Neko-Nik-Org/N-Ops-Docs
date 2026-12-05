@@ -6,7 +6,7 @@ description: CPU, RAM and disk metrics out of the box, plus your own custom metr
 
 # Metrics & monitoring
 
-:::info Planned
+:::info[Planned]
 Metrics and monitoring is not working yet. This page describes what it is meant to do. See [Project status](/get-started/status).
 :::
 

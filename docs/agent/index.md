@@ -10,7 +10,7 @@ description: The program on each Linux server that connects it to N-Ops. In earl
 
 The [agent](https://github.com/Neko-Nik-Org/N-Ops-Agent) is a small program, written in Go, that runs on each Linux server and connects it to N-Ops.
 
-:::note Early development
+:::note[Early development]
 You can't manage real servers with it yet. It isn't connected to the Main API, and the connection is **not encrypted or authenticated**. Run it only for development.
 :::
 

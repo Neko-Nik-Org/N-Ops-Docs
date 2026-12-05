@@ -22,6 +22,6 @@ How each N-Ops module works. Several are still being built; check [Project statu
 | [Automation workflows](./workflows.md) | Automation you can see |
 | [Custom service logs](./service-logs.md) | Your own logs, in one place (planned) |
 
-:::tip New here?
+:::tip[New here?]
 Read [How a request flows](/get-started/concepts/architecture) first. It explains the checks, queues and records that every module relies on.
 :::

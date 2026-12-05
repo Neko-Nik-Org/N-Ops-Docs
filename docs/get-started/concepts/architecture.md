@@ -7,7 +7,7 @@ description: The five steps every request in N-Ops goes through, from the browse
 
 # How a request flows
 
-:::note The design
+:::note[The design]
 This is how N-Ops is designed to work. Server queues, approvals and the audit log are not working yet. See [Project status](/get-started/status).
 :::
 

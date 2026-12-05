@@ -6,7 +6,7 @@ description: Add servers with a join ID, group them by tag, and control what can
 
 # Server inventory & access
 
-:::info Preview
+:::info[Preview]
 Adding servers isn't possible yet. **Server policies** and the **command library** can be tried in the web app, but they run on sample data and enforce nothing. See [Project status](/get-started/status).
 :::
 
@@ -48,6 +48,6 @@ SSH access is a separate yes or no, and can require [approval](./approvals.md). 
 
 Container management is its own policy module, so you can allow container restarts on a server without allowing arbitrary commands.
 
-:::tip Start strict
+:::tip[Start strict]
 Begin with **Selected commands** on production servers and widen it as your team finds what it needs. Approvals make the gaps easy to spot.
 :::

@@ -85,7 +85,7 @@ const config: Config = {
   },
 
   // Self-hosted brand fonts (Space Grotesk, Inter, JetBrains Mono).
-  clientModules: ['./src/clientModules/fonts.ts'],
+  clientModules: ['./src/clientModules/fonts.ts', './src/clientModules/mermaid.ts'],
 
   headTags: [
     {tagName: 'meta', attributes: {name: 'theme-color', content: '#0B1118'}},
@@ -194,7 +194,7 @@ const config: Config = {
         height: 32,
       },
       items: [
-        ...SECTIONS.filter((s) => s.id !== 'contributing').map(({id, label}) => ({
+        ...SECTIONS.map(({id, label}) => ({
           ...navSection(id, label),
           position: 'left' as const,
         })),
@@ -203,7 +203,6 @@ const config: Config = {
           label: 'Community',
           position: 'right',
           items: [
-            navSection('contributing', 'Contributing'),
             {label: 'Changelog', to: '/changelog'},
             {label: 'Releases', href: `${GITHUB}/releases`},
             {label: 'Report an issue', href: `${GITHUB}/issues`},

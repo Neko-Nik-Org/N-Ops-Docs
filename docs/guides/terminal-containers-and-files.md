@@ -6,7 +6,7 @@ description: Use the browser terminal, run commands on many servers at once, and
 
 # Terminal, containers & files
 
-:::info Planned
+:::info[Planned]
 The terminal, containers and file manager module is not working yet. This page describes what it is meant to do. See [Project status](/get-started/status).
 :::
 
@@ -32,6 +32,6 @@ Start, stop, restart and check the status of system services.
 
 Browse, upload, download and edit files on a server from the browser.
 
-:::note Everything is checked
+:::note[Everything is checked]
 Each action goes through the same five steps as any other request. See [How a request flows](/get-started/concepts/architecture).
 :::

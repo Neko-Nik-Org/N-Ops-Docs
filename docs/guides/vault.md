@@ -15,7 +15,7 @@ Secrets and config, encrypted and versioned.
 - Add environment variables per environment (tag), add new versions and roll back.
 - Import a `.env` file. Names use letters, numbers and `_`; values can be up to 255 bytes.
 
-:::info Preview
+:::info[Preview]
 Config files, notes, certificates, organization-wide files, SSH keys, **My vault** with sharing, and reveal requests can be tried in the web app but run on sample data. **Don't put anything real in them.** See [Project status](/get-started/status).
 :::
 

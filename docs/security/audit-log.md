@@ -6,7 +6,7 @@ description: What N-Ops records, who can see it, and how to export it.
 
 # Audit log
 
-:::info Planned
+:::info[Planned]
 The audit log is not working yet. This page describes what it is meant to do. See [Project status](/get-started/status).
 :::
 

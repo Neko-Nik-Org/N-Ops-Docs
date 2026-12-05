@@ -72,5 +72,5 @@ npm run docusaurus docs:version 1.0              # Get Started (default instance
 
 - Short sentences. One idea per paragraph.
 - Write for the person doing the task, not about the software.
-- Put unconfirmed details behind a `:::note Work in progress` box, and leave a `{/* TODO */}` comment saying what is missing.
+- Put unconfirmed details behind a `:::note[Work in progress]` box (titles go in square brackets), and leave a `{/* TODO */}` comment saying what is missing.
 - Diagrams: use a code block with the language set to `mermaid`.
