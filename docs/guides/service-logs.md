@@ -8,7 +8,7 @@ description: Planned. Define your own logs, then view, filter and export them in
 
 Your own logs, in one place.
 
-:::info Planned
+:::info[Planned]
 This module is planned and not built yet. This page describes what it is meant to do.
 :::
 

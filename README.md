@@ -1,4 +1,6 @@
-# docs.nops.app
+# N-Ops Docs
+
+**Live site: [docs.nops.app](https://docs.nops.app)**
 
 The documentation site for [N-Ops](https://nops.app), the open-source control plane for Linux servers, secrets, containers and jobs. Built with Docusaurus 3.10.
 
@@ -26,7 +28,7 @@ docs/
   api/                   /api
   mobile/                /mobile
   security/              /security
-  contributing/          /contributing   (in the Community menu)
+  contributing/          /contributing
 changelog/               /changelog      blog used as a changelog
 src/
   pages/index.tsx        home page layout
@@ -55,19 +57,6 @@ npm run docusaurus docs:version:api 1.0     # any non-default section
 npm run docusaurus docs:version 1.0         # get-started (default)
 ```
 
-## Brand
-
-| Token | Light | Dark |
-| --- | --- | --- |
-| Background | `#F4F6F8` | `#0B1118` |
-| Surface | `#FFFFFF` | `#111922` |
-| Text | `#0B1118` | `#E8EEF5` |
-| Muted | `#5D6673` | `#9AA6B4` |
-| Accent text | `#0B7F62` | `#4CF2C0` |
-| Gradient | `#4CF2C0 → #8A7CFF` | same |
-
-Fonts: Space Grotesk (headings), Inter (body), JetBrains Mono (code and labels), all self-hosted through `@fontsource-variable`.
-
 ## Deploy
 
 Cloudflare Workers static assets, configured in `wrangler.jsonc`. Wrangler needs Node 22.12 or newer.
@@ -78,10 +67,18 @@ npm run preview      # build and serve locally with Wrangler
 npm run deploy       # build and publish
 ```
 
-## Before going live
+## Links
 
-- Replace the placeholders marked `TODO` in the docs (search the repo for `TODO`).
-- Point `docs.nops.app` at the Cloudflare Worker (see Deploy).
+| | |
+| --- | --- |
+| **Documentation** | [Home](https://docs.nops.app) · [Get started](https://docs.nops.app/get-started) · [Quickstart](https://docs.nops.app/get-started/quickstart) · [Project status](https://docs.nops.app/get-started/status) · [Architecture](https://docs.nops.app/get-started/concepts/architecture) · [Guides](https://docs.nops.app/guides) · [Self-hosting](https://docs.nops.app/self-hosting) · [Agent](https://docs.nops.app/agent) · [API](https://docs.nops.app/api) · [Mobile](https://docs.nops.app/mobile) · [Security](https://docs.nops.app/security) · [Contributing](https://docs.nops.app/contributing) · [Changelog](https://docs.nops.app/changelog) |
+| **Repositories** | [Main API](https://github.com/Neko-Nik-Org/N-Ops-Main-API) · [Admin UI](https://github.com/Neko-Nik-Org/N-Ops-Admin-UI) · [Mobile App](https://github.com/Neko-Nik-Org/N-Ops-Mobile-App) · [Agent](https://github.com/Neko-Nik-Org/N-Ops-Agent) · [Docs](https://github.com/Neko-Nik-Org/N-Ops-Docs) · [Website](https://github.com/Neko-Nik-Org/N-Ops-WebSite) · [PLD Cron](https://github.com/Neko-Nik-Org/N-Ops-PLD-Cron) · [Organization](https://github.com/Neko-Nik-Org) |
+| **Docker images** | [Main API](https://hub.docker.com/r/neko7nik/n-ops-main-api) · [Admin UI](https://hub.docker.com/r/neko7nik/n-ops-admin-ui) · [PLD Cron](https://hub.docker.com/r/neko7nik/n-ops-pld-cron) |
+| **Website** | [nops.app](https://nops.app) · [Pricing](https://nops.app/pricing) · [Roadmap](https://nops.app/roadmap) · [FAQ](https://nops.app/faq) · [Waitlist](https://nops.app/waitlist) · [Press](https://nops.app/press) · [YouTube](https://www.youtube.com/watch?v=ljCA4-unSYY) |
+| **Help** | [Contact](https://nops.app/contact) · [Feedback](https://nops.app/feedback) · [Issues](https://github.com/Neko-Nik-Org/N-Ops-Main-API/issues) · [Releases](https://github.com/Neko-Nik-Org/N-Ops-Main-API/releases) · [Report a vulnerability](https://nops.app/security) |
+| **Support the project** | [GitHub Sponsors](https://github.com/sponsors/Neko-Nik) · [Buy Me a Coffee](https://buymeacoffee.com/nekonik) · [PayPal](https://paypal.me/tnr777) |
+| **Legal** | [Privacy](https://nops.app/privacy) · [Terms](https://nops.app/terms) · [GPL v3.0](https://nops.app/gpl) |
+| **Company** | [Neko Nik](https://nekonik.org) · [YSPL](https://www.yukthi.com) |
 
 ## License
 

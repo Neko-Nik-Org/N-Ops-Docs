@@ -8,7 +8,7 @@ description: Start the control plane, create your organization, invite your team
 
 This page takes you from nothing to a running control plane with your team invited and a first secret stored.
 
-:::note Work in progress
+:::note[Work in progress]
 N-Ops is in early development. Connecting servers isn't possible yet. See [Project status](./status.md).
 :::
 

@@ -34,7 +34,7 @@ The app renews its session by itself. A phone that isn't used for 7 days has to 
 - **On the phone:** open your profile and choose to unlink. The app clears its saved sign-in and PIN.
 - **In the web app:** remove the device under **Account → Devices**.
 
-:::warning Lost phone
+:::warning[Lost phone]
 Removing a device in the web app stops it from renewing its sign-in, but a session it already has can keep working for **up to 3 hours**.
 :::
 

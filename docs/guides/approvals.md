@@ -6,7 +6,7 @@ description: Make sensitive actions wait for a second person, discuss them in a 
 
 # Approvals & sign-off
 
-:::info Preview
+:::info[Preview]
 Approvals are a preview. The screens in the web app run on **sample data** because the Main API has no endpoints for this yet, so nothing is saved or enforced. This page describes the intended behaviour. See [Project status](/get-started/status).
 :::
 

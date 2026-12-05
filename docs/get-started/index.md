@@ -22,7 +22,7 @@ Think of it as one shared screen for the whole team, with the right doors locked
 
 There is also an [N-Ops app for iOS and Android](/mobile) with a smaller set of features for when you are away from a desk.
 
-:::tip No CLI to learn
+:::tip[No CLI to learn]
 Everything happens in the web app. There is no command-line tool to install on your laptop.
 :::
 

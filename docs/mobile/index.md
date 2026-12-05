@@ -10,7 +10,7 @@ description: The N-Ops app for iOS and Android, what works today, and how to bui
 
 The [N-Ops mobile app](https://github.com/Neko-Nik-Org/N-Ops-Mobile-App) is for when you are away from a desk. It runs on phones and tablets, in portrait and landscape: iOS 15.1 or newer, Android 7.0 (API 24) or newer.
 
-:::note Early development
+:::note[Early development]
 There are no releases yet, so the app is not in the App Store or Google Play. To try it, [build it from source](#build-from-source).
 :::
 

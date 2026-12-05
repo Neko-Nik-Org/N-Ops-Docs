@@ -10,7 +10,7 @@ description: HTTP API reference for the N-Ops Main API.
 
 Reference for the [N-Ops Main API](https://github.com/Neko-Nik-Org/N-Ops-Main-API), the control-plane backend. The web and mobile apps use these endpoints.
 
-:::note In active development
+:::note[In active development]
 This reference follows the current source. Paths and fields may still change between releases.
 :::
 

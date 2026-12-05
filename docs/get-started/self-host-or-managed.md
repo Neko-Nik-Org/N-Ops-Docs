@@ -32,6 +32,6 @@ Start with the [Self-Hosting](/self-hosting) section.
 
 See [pricing on nops.app](https://nops.app/pricing) and [join the waitlist](https://nops.app/waitlist).
 
-:::info Moving later
+:::info[Moving later]
 You can start self-hosted and move to managed later, or the other way round. A migration guide will be added here once Managed Cloud leaves early access.
 :::

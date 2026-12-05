@@ -61,6 +61,6 @@ curl "$NOPS_URL/vault/secret/keys/read/12/1" -H "x-nops-token: $NOPS_TOKEN"
 
 The response has `project_id`, `secret_id`, `tag_id`, `secret_value`, `hide_from_ui` and `details`.
 
-:::note Hidden secrets
+:::note[Hidden secrets]
 A version saved with `hide_from_ui: true` returns `404` here. Reading hidden values needs API keys, which are [not available yet](./authentication.md#api-keys).
 :::

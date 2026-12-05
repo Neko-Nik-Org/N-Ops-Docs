@@ -6,7 +6,7 @@ description: Connect PostgreSQL and run queries from the browser. Redis and Rabb
 
 # Databases & services
 
-:::info Planned
+:::info[Planned]
 Database and service management is not working yet. This page describes what it is meant to do. See [Project status](/get-started/status).
 :::
 

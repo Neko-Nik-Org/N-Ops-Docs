@@ -7,7 +7,7 @@ description: Run the N-Ops Main API and web app with Docker.
 
 # Self-host with Docker
 
-:::note Work in progress
+:::note[Work in progress]
 There are no tagged releases yet. The `latest` images follow the `main` branch. For anything you want to keep stable, pin an image tagged with a commit hash.
 :::
 

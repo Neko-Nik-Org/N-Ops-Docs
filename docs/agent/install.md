@@ -7,7 +7,7 @@ description: Run the agent and orchestrator from source for development.
 
 # Run the agent
 
-:::note No installer yet
+:::note[No installer yet]
 There are no packages or releases, and servers can't be added from the web app yet.
 :::
 
@@ -27,6 +27,6 @@ NOPS_SERVER_ID=web-01 go run ./cmd/agent
 
 The orchestrator logs `server online`, then a heartbeat every 5 seconds.
 
-:::warning Development only
+:::warning[Development only]
 The orchestrator listens on every network interface and accepts any client. Block port `50051` from other machines.
 :::

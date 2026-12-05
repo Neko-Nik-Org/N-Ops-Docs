@@ -35,7 +35,7 @@ Your proxy must overwrite `x-real-ip`, because IP and country restrictions trust
 
 The response has `session_id`, `is_2fa_required`, `is_2fa_enforced` and a `data` object with the user, organization, permissions and tags.
 
-:::warning Two-factor sign-in is not finished
+:::warning[Two-factor sign-in is not finished]
 If the account has two-factor sign-in turned on, the response has `is_2fa_required: true` and a `temporary_auth_token` instead of a session. The endpoints that verify the second factor are not available yet.
 :::
 

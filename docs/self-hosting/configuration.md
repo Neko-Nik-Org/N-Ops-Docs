@@ -19,7 +19,7 @@ The [Main API](/api) is configured with environment variables. It refuses to sta
 | `API_WORKERS_COUNT` | Optional, default `4` |
 | `RUST_LOG` | Optional log filter, default `info` |
 
-:::danger Back up the master encryption key
+:::danger[Back up the master encryption key]
 Keep it somewhere outside the control plane machine. Without it, a backup of the database cannot be decrypted.
 :::
 

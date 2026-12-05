@@ -12,7 +12,7 @@ People sign in with a username, password and a CAPTCHA check. A session lasts 3 
 
 ## Two-factor sign-in
 
-:::warning Not available yet
+:::warning[Not available yet]
 Authenticator app and email codes are planned, along with security keys. The screens and policy switches exist, but the API can't verify a second factor. **Don't turn on 2FA enforcement yet.**
 :::
 
