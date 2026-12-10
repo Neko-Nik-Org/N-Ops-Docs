@@ -32,6 +32,7 @@ The [agent](/agent) for your servers is still in early development.
 | --- | --- |
 | Docker with Compose | [Self-host with Docker](./docker.md) |
 | Podman | [Self-host with Podman](./podman.md) |
+| Push notifications for the mobile app | [Push gateway](./push-gateway.md) |
 
 ## Before you go live
 
