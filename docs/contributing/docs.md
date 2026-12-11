@@ -68,6 +68,16 @@ npm run docusaurus docs:version:api 1.0          # the API section
 npm run docusaurus docs:version 1.0              # Get Started (default instance)
 ```
 
+## Deploy
+
+The site is deployed as Cloudflare Workers static assets, configured in `wrangler.jsonc`. Wrangler needs Node.js 22.12 or newer.
+
+```bash
+npx wrangler login   # once
+npm run preview      # build and serve locally with Wrangler
+npm run deploy       # build and publish
+```
+
 ## Writing style
 
 - Short sentences. One idea per paragraph.

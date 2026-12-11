@@ -7,6 +7,10 @@ description: Run the N-Ops web app locally and find your way around its screens 
 
 # Web app: start and UI structure
 
+## Tech stack
+
+React 19, TypeScript, Vite, Tailwind CSS v4, TanStack Query, Jotai, React Router, React Hook Form with Yup, Recharts, Vitest with Testing Library, and oxlint.
+
 ## Start it
 
 You need Node.js 22 (see `.nvmrc`), npm and a running [Main API](https://github.com/Neko-Nik-Org/N-Ops-Main-API) whose `ALLOWED_ORIGINS` includes `http://localhost:5173`.

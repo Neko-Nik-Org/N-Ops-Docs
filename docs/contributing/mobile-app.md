@@ -7,6 +7,10 @@ description: Run the N-Ops mobile app locally and find your way around its scree
 
 # Mobile app: start and UI structure
 
+## Tech stack
+
+React Native 0.88, React 19, TypeScript, React Navigation (native stack and drawer), Reanimated, Vision Camera and Jest.
+
 This page is for developers. To use the app, see [Mobile](/mobile).
 
 ## Start it

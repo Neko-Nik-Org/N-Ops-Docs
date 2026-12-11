@@ -69,6 +69,16 @@ docker compose up -d    # serves on http://127.0.0.1:8080
 
 `API_BASE_URL` is the public address of the API, without a trailing slash. The web app's address must be listed in the API's `ALLOWED_ORIGINS`. The Turnstile key in `.env.example` is Cloudflare's test key; use your own in production.
 
+The web app container reads these settings when it starts. None are baked into the image, and it won't start if a required one is missing.
+
+| Docker (`.env` / compose) | Local dev (`.env`, Vite) | Description |
+| --- | --- | --- |
+| `API_BASE_URL` | `VITE_API_BASE_URL` | Main API base URL, no trailing slash. **Required.** |
+| `TURNSTILE_SITE_KEY` | `VITE_TURNSTILE_SITE_KEY` | Cloudflare Turnstile site key for the sign-in widget. **Required.** |
+| — | `DEV_ALLOWED_HOSTS` | Optional. Extra dev-server hostnames, comma-separated (for example when tunnelling). |
+
+To build the image yourself, run `docker build -t neko7nik/n-ops-admin-ui:latest .` in the web app repository.
+
 ## 6. Add HTTPS
 
 Both containers listen on `127.0.0.1` only. Put a reverse proxy with TLS in front of them. For the API it must set the `x-real-ip` header.

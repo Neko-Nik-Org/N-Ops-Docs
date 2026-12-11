@@ -30,6 +30,6 @@ docker compose logs -f hibp-fetch
 
 The included Compose file runs a **dry run** that downloads about 100 MB. For the full dataset, remove `HIBP_DRY_RUN` and mount a data folder with enough space. The default schedule refreshes every 5 days at 03:00.
 
-The [repository README](https://github.com/Neko-Nik-Org/N-Ops-PLD-Cron#readme) covers every setting, the file format and rollback.
+The [reference](./pwned-passwords-reference.md) covers every setting, the file format, rollback and troubleshooting.
 
 Password data is by Have I Been Pwned, licensed CC BY 4.0.
